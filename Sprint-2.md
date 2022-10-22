@@ -7,7 +7,7 @@ Attendees: Siddhesh Mishra, Natheshan Rasaiah, Kevin Prom, Amanda Marsillo, Jona
 - Started a google doc to keep track of progress
 
 
-# Meeting #2: Date: October 22nd, 2022 10:30 AM 
+# Meeting #4: Date: October 22nd, 2022 10:30 AM 
 
 Attendees: Siddhesh Mishra, Kevin Prom, Natheshan Rasaiah, Amanda Marsillo, Jonathan Perlman, Charlie Huang, Joey Moarbes, Samdarshi Tiwari, and Ankita Ingle
 
