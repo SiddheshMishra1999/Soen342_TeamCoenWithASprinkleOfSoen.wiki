@@ -11,5 +11,14 @@ Attendees: Siddhesh Mishra, Natheshan Rasaiah, Kevin Prom, Amanda Marsillo, Jona
 
 Attendees: Siddhesh Mishra, Kevin Prom, Natheshan Rasaiah, Amanda Marsillo, Jonathan Perlman, Charlie Huang, Joey Moarbes, Samdarshi Tiwari, and Ankita Ingle
 
-- Meeting to see how far everyone got and make sure no one is stuck on anything
-- 
+- Meeting to see how far everyone got 
+- Make sure no one is stuck on anything
+
+
+# Meeting #5: Date: October 22nd, 2022 10:30 AM 
+
+Attendees: Siddhesh Mishra, Kevin Prom, Natheshan Rasaiah, Amanda Marsillo, Jonathan Perlman, Charlie Huang, Joey Moarbes, Samdarshi Tiwari, and Ankita Ingle
+
+- Meeting to finalize the vision document 
+- Make sure all sections are completed 
+- Checked off all deliverables
