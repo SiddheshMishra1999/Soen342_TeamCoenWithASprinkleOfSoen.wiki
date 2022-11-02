@@ -15,7 +15,7 @@ Attendees: Siddhesh Mishra, Kevin Prom, Natheshan Rasaiah, Amanda Marsillo, Jona
 - Make sure no one is stuck on anything
 
 
-# Meeting #5: Date: October 22nd, 2022 10:30 AM 
+# Meeting #5: Date: November 1st, 2022 10:00 PM 
 
 Attendees: Siddhesh Mishra, Kevin Prom, Natheshan Rasaiah, Amanda Marsillo, Jonathan Perlman, Charlie Huang, Joey Moarbes, Samdarshi Tiwari, and Ankita Ingle
 
