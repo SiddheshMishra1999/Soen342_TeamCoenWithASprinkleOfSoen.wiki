@@ -1,4 +1,4 @@
-# Meeting #1: Date: November 19th, 2022 8:30 AM to 9:30 AM
+# Meeting #6: Date: November 19th, 2022 8:30 AM to 9:30 AM
 
 Attendees: Siddhesh Mishra, Natheshan Rasaiah, Amanda Marsillo, Jonathan Perlman, Charlie Huang, Joey Moarbes, Ankita Ingle, Samdarshi Tiwari
 
